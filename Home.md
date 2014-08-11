@@ -1,5 +1,7 @@
 Welcome to the Phoenix wiki, unfortunately the old pages were nuked accidentally, so I'm adding new content to cover.
 
+# [[API (in Pseudo Java)]]
+
 # Example Configs
 
 - @TeeTrinkers vim like modal config 
