@@ -6,14 +6,16 @@ It's not written in JavaScript. But this pseudo-code conveys more information, s
 
 listed here:  https://github.com/jasonm23/phoenix/blob/master/Phoenix/PHHotKey.m#L75-L131 */
 
+## API
 ```
 class api
-  static Hotkey bind(String key, Array<String> mods, Fn()->boolean callback);
-  static void reload(String path);
-  static void launch(String appName);
-  static void alert(String msg, double durationSeconds);
-  static void runCommand(String commandPath, Array args); // Uses NSTask to run commands
-  static void setTint(Array red, Array green, Array blue);
+  static Hotkey bind(String key, Array<String> mods, Function callback)
+  static void reload(String path)
+  static void launch(String appName)
+  static void alert(String message, double durationSeconds)
+  static void runCommand(String commandPath, Array args)
+  static void log(String message)
+  static void setTint(Array red, Array green, Array blue)
 end
 ```
 ## Window
