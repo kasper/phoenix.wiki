@@ -2,7 +2,7 @@ It's not written in JavaScript. But this pseudo-code conveys more information, s
 
 **Valid modifiers:** `cmd` | `alt` | `ctrl` | `shift` (case insensitive)
 
-**Valid keys:** single case insensitive character or special keys (F-keys, numpad, etc) 
+**Valid keys:** single case insensitive character or special keys (F-keys, numpad, etc)
 
 listed here:  https://github.com/jasonm23/phoenix/blob/master/Phoenix/PHHotKey.m#L75-L131 */
 
@@ -20,73 +20,76 @@ end
 ```
 ## Window
 
-Safe to say most of the stuff we do is in here... 
-```
-class Window
-  static Window focusedWindow();
-  static Array<Window> allWindows();
-  static Array<Window> visibleWindows();
-  static Array<Window> visibleWindowsMostRecentFirst();
-  Array<Window> otherWindowsOnSameScreen();
-  Array<Window> otherWindowsOnAllScreens();
+Safe to say most of the stuff we do is in here...
 
 ```
+class Window
+  static Window focusedWindow()
+  static Array<Window> allWindows()
+  static Array<Window> visibleWindows()
+  static Array<Window> visibleWindowsMostRecentFirst()
+  Array<Window> otherWindowsOnSameScreen()
+  Array<Window> otherWindowsOnAllScreens()
+
+```
+
 Every screen (aka monitor or display) combines to form a giant rectangle. Every window lives in this
 rectangle. So this is why window positions and sizes don't have a "screen" parameter. It's already
 taken into account by the coordinates you give it. To figure out coordinates on a given screen, use
 the Screen methods.
+
 ```
-  Rect frame();
-  Point topLeft();
-  Size size();
-  void setFrame(Rect frame);
-  void setTopLeft(Point thePoint);
-  void setSize(Size theSize);
-  void maximize();
-  void minimize();
-  void unMinimize();
-  Screen screen();
-  App app();
-  boolean isNormalWindow();
-  boolean focusWindow();
-  void focusWindowLeft();
-  void focusWindowRight();
-  void focusWindowUp();
-  void focusWindowDown();
-  Array<Window> windowsToWest();
-  Array<Window> windowsToEast();
-  Array<Window> windowsToNorth();
-  Array<Window> windowsToSouth();
-  String title();
-  boolean isWindowMinimized();
+  Rect frame()
+  Point topLeft()
+  Size size()
+  void setFrame(Rect frame)
+  void setTopLeft(Point thePoint)
+  void setSize(Size theSize)
+  void maximize()
+  void minimize()
+  void unMinimize()
+  Screen screen()
+  App app()
+  boolean isNormalWindow()
+  boolean focusWindow()
+  void focusWindowLeft()
+  void focusWindowRight()
+  void focusWindowUp()
+  void focusWindowDown()
+  Array<Window> windowsToWest()
+  Array<Window> windowsToEast()
+  Array<Window> windowsToNorth()
+  Array<Window> windowsToSouth()
+  String title()
+  boolean isWindowMinimized()
 end
 
 ```
 ## App
 ```
 class App
-  static Array<App> runningApps();
-  Array<Window> allWindows();
-  Array<Window> visibleWindows();
-  String title();
-  boolean isHidden();
-  void show();
-  void hide();
-  int pid();
-  void kill();
-  void kill9();
+  static Array<App> runningApps()
+  Array<Window> allWindows()
+  Array<Window> visibleWindows()
+  String title()
+  boolean isHidden()
+  void show()
+  void hide()
+  int pid()
+  void kill()
+  void kill9()
 end
 ```
 
 ## Screen
 
-Frame sizes and get the next previous screen on a multi screen layout, get the current screen for an `Window` through the `Window` api. 
+Frame sizes and get the next previous screen on a multi screen layout, get the current screen for an `Window` through the `Window` api.
 ```
 class Screen
-  Rect frameIncludingDockAndMenu();
-  Rect frameWithoutDockOrMenu();
-  Screen nextScreen();
-  Screen previousScreen();
+  Rect frameIncludingDockAndMenu()
+  Rect frameWithoutDockOrMenu()
+  Screen nextScreen()
+  Screen previousScreen()
 end
 
 ```
@@ -95,10 +98,10 @@ end
 A Hotkey definition which can be enabled or disabled, loop them and enable / disable en masse to do modal style control of your desktop.
 ```
 class Hotkey
-  boolean enable();
-  void disable();
-  String key();
-  Array<String> mods();
+  boolean enable()
+  void disable()
+  String key()
+  Array<String> mods()
 end
 ```
 ## Mouse Position
@@ -106,8 +109,8 @@ end
 The position of the mouse, captured and restored to and from a `Point`
 ```
 class MousePosition
-  static Point capture();
-  static void  restore(Point mousePoint);
+  static Point capture()
+  static void  restore(Point mousePoint)
 end
 ```
 ## Point
@@ -131,6 +134,7 @@ end
 ## Rectangle
 
 You guessed it, a 2D oblong.
+
 ```
 class Rect
   property double x
