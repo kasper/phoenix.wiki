@@ -7,7 +7,8 @@ It's not written in JavaScript. But this pseudo-code conveys more information, s
 listed here:  https://github.com/jasonm23/phoenix/blob/master/Phoenix/PHHotKey.m#L75-L131 */
 
 ## API
-```
+
+~~~java
 class api
   static Hotkey bind(String key, Array<String> mods, Function callback)
   static void reload(String path)
@@ -17,12 +18,12 @@ class api
   static void log(String message)
   static void setTint(Array red, Array green, Array blue)
 end
-```
-## Window
+~~~
 
+## Window
 Safe to say most of the stuff we do is in here...
 
-```
+~~~java
 class Window
   static Window focusedWindow()
   static Array<Window> allWindows()
@@ -30,15 +31,14 @@ class Window
   static Array<Window> visibleWindowsMostRecentFirst()
   Array<Window> otherWindowsOnSameScreen()
   Array<Window> otherWindowsOnAllScreens()
-
-```
+~~~
 
 Every screen (aka monitor or display) combines to form a giant rectangle. Every window lives in this
 rectangle. So this is why window positions and sizes don't have a "screen" parameter. It's already
 taken into account by the coordinates you give it. To figure out coordinates on a given screen, use
 the Screen methods.
 
-```
+~~~java
   Rect frame()
   Point topLeft()
   Size size()
@@ -63,10 +63,11 @@ the Screen methods.
   String title()
   boolean isWindowMinimized()
 end
+~~~
 
-```
 ## App
-```
+
+~~~java
 class App
   static Array<App> runningApps()
   Array<Window> allWindows()
@@ -79,67 +80,72 @@ class App
   void kill()
   void kill9()
 end
-```
+~~~
 
 ## Screen
 
 Frame sizes and get the next previous screen on a multi screen layout, get the current screen for an `Window` through the `Window` api.
-```
+
+~~~java
 class Screen
   Rect frameIncludingDockAndMenu()
   Rect frameWithoutDockOrMenu()
   Screen nextScreen()
   Screen previousScreen()
 end
+~~~
 
-```
 ## Hotkey
 
 A Hotkey definition which can be enabled or disabled, loop them and enable / disable en masse to do modal style control of your desktop.
-```
+
+~~~java
 class Hotkey
   boolean enable()
   void disable()
   String key()
   Array<String> mods()
 end
-```
+~~~
+
 ## Mouse Position
 
 The position of the mouse, captured and restored to and from a `Point`
-```
+~~~java
 class MousePosition
   static Point capture()
   static void  restore(Point mousePoint)
 end
-```
+~~~
+
 ## Point
 
 A simple point object for 2D coords.
-```
+~~~java
 class Point
   property double x
   property double y
 end
-```
+~~~
+
 ## Size
 
 A simple 2D size object
-```
+~~~java
 class Size
   property double width
   property double height
 end
-```
+~~~
 ## Rectangle
 
 You guessed it, a 2D oblong.
 
-```
+~~~java
 class Rect
   property double x
   property double y
   property double width
   property double height
 end
-```
+~~~
