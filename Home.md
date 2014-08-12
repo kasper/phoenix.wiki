@@ -1,4 +1,4 @@
-Welcome to the Phoenix wiki, unfortunately the old pages were nuked accidentally, so I'm adding new content to cover.
+Welcome to the Phoenix wiki.
 
 # [[JavaScript-API-documentation]]
 
@@ -10,3 +10,5 @@ Welcome to the Phoenix wiki, unfortunately the old pages were nuked accidentally
   - https://github.com/jasonm23/Phoenix-config/blob/master/.phoenix.litcoffee
 - @Jakemcc's config 
   - https://github.com/jakemcc/dotfiles/blob/master/phoenix.js
+
+Feel free to add a link to your own config above.
