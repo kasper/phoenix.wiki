@@ -10,5 +10,7 @@ Welcome to the Phoenix wiki.
   - https://github.com/jasonm23/Phoenix-config/blob/master/.phoenix.litcoffee
 - @Jakemcc's config 
   - https://github.com/jakemcc/dotfiles/blob/master/phoenix.js
+- @sennah911's config
+  - https://gist.github.com/sennah911/10012494
 
 Feel free to add a link to your own config above.
