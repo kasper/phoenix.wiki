@@ -2,9 +2,7 @@ It's not written in JavaScript. But this pseudo-code conveys more information, s
 
 **Valid modifiers:** `cmd` | `alt` | `ctrl` | `shift` (case insensitive)
 
-**Valid keys:** single case insensitive character or special keys (F-keys, numpad, etc)
-
-listed here:  https://github.com/jasonm23/phoenix/blob/master/Phoenix/PHHotKey.m#L75-L131 */
+**Valid keys:** single case insensitive character or special keys ([plus F-keys, numpad, etc. listed here](https://github.com/jasonm23/phoenix/blob/master/Phoenix/PHHotKey.m#L75-L131))
 
 ## API
 
