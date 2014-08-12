@@ -2,6 +2,10 @@ Welcome to the Phoenix wiki.
 
 # [[JavaScript-API-documentation]]
 
+# Additional JS Libraries
+
+Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscore.html), you can use it's features in your configs.
+
 # Example Configs
 
 - @TeeTrinkers vim like modal config
