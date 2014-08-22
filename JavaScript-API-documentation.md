@@ -4,6 +4,23 @@ It's not written in JavaScript. But this pseudo-code conveys more information, s
 
 **Valid keys:** single case insensitive character or special keys ([plus F-keys, numpad, etc. listed here](https://github.com/jasonm23/phoenix/blob/master/Phoenix/PHHotKey.m#L75-L131))
 
+
+## Require
+
+You can modularize your config using the `require` function. It will
+load the referenced .js file and reload it if changes are detected.
+
+~~~javascript
+require('<path to some.js file>');
+~~~
+
+If the path is a relative path it's resolved relative to the (real)
+location of the .phoenix.js file. If the .phoenix.js file is a symlink
+the symlink is resolved before resolving the location of the required
+file.
+
+This feature was contributed by @pascalw.
+
 ## API
 
 ~~~java
