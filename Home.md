@@ -4,7 +4,7 @@ Welcome to the Phoenix wiki.
 
 # Additional JS Libraries
 
-Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscore.html), you can use it's features in your configs.
+Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscore.html), you can use its features in your configs.
 
 # Example Configs
 
