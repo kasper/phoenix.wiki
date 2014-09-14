@@ -18,5 +18,7 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
   - https://gist.github.com/sennah911/10012494
 - An anonymous config found on gist.
   - https://gist.github.com/anonymous/6dd96345f4a805dc7497
+- @alswl's config
+  - https://github.com/alswl/.oOo./blob/master/.phoenix.js
 
 Feel free to add a link to your own config above.
