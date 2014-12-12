@@ -8,17 +8,17 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
 
 # Example Configs
 
-- @TeeTrinkers vim like modal config
+- @TeeTrinker’s vim like modal config
   - https://gist.github.com/teetrinkers/9435065
-- @JasonM23's config in literate coffee-script
+- @JasonM23’s config in literate coffee-script
   - https://github.com/jasonm23/Phoenix-config/blob/master/.phoenix.litcoffee
-- @Jakemcc's config
+- @Jakemcc’s config
   - https://github.com/jakemcc/dotfiles/blob/master/phoenix.js
-- @sennah911's config
+- @sennah911’s config
   - https://gist.github.com/sennah911/10012494
 - An anonymous config found on gist.
   - https://gist.github.com/anonymous/6dd96345f4a805dc7497
-- @alswl's config
+- @alswl’s config
   - https://github.com/alswl/.oOo./blob/master/.phoenix.js
 
 Feel free to add a link to your own config above.
