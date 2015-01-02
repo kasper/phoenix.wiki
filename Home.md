@@ -13,7 +13,7 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
 - @JasonM23’s config in literate coffee-script
   - https://github.com/jasonm23/Phoenix-config/blob/master/.phoenix.litcoffee
 - @Jakemcc’s config
-  - https://github.com/jakemcc/dotfiles/blob/master/phoenix.js
+  - https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js
 - @sennah911’s config
   - https://gist.github.com/sennah911/10012494
 - An anonymous config found on gist.
