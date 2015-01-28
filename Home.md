@@ -11,7 +11,7 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
 - @TeeTrinker’s vim like modal config
   - https://gist.github.com/teetrinkers/9435065
 - @JasonM23’s config in literate coffee-script
-  - https://github.com/jasonm23/Phoenix-config/blob/master/.phoenix.litcoffee
+  - https://github.com/jasonm23/Phoenix-config/blob/master/Phoenix-config.litcoffee
 - @Jakemcc’s config
   - https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js
 - @sennah911’s config
