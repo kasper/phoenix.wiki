@@ -22,5 +22,9 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
   - https://github.com/alswl/.oOo./blob/master/.phoenix.js
 - @kasper’s config
   - https://gist.github.com/kasper/b7c2a1596a90246c9ccd
+- @nb's config - maximize, move between screens, left/right half
+  - https://github.com/nb/dotfiles/blob/master/phoenix.js
+- @nylen's config - move windows around in grid layouts
+  - https://github.com/nylen/phoenix-config
 
 Feel free to add a link to your own config above.
