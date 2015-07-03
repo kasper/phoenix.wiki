@@ -1,4 +1,4 @@
-# [[JavaScript-API-documentation]]
+# [[JavaScript-API]]
 
 # Additional JS Libraries
 
