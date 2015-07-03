@@ -1,10 +1,15 @@
-# [[JavaScript-API]]
+Phoenix
+=======
 
-# Additional JS Libraries
+## [[JavaScript-API]]
+
+## Additional JS Libraries
 
 Phoenix currently includes [Underscore.js](http://underscorejs.org), you can use its features in your configuration.
 
-# Examples
+## Examples
+
+Feel free to add your own configuration to show other people the nice things you can do.
 
 - @TeeTrinker’s vim like modal config
   - https://gist.github.com/teetrinkers/9435065
@@ -24,5 +29,3 @@ Phoenix currently includes [Underscore.js](http://underscorejs.org), you can use
   - https://github.com/nb/dotfiles/blob/master/phoenix.js
 - @nylen's config - move windows around in grid layouts
   - https://github.com/nylen/phoenix-config
-
-Feel free to add a link to your own config above.
