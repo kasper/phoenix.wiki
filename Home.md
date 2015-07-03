@@ -1,10 +1,8 @@
-Welcome to the Phoenix wiki.
-
 # [[JavaScript-API-documentation]]
 
 # Additional JS Libraries
 
-Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscore.html), you can use its features in your configs.
+Phoenix currently includes [Underscore.js](http://underscorejs.org), you can use its features in your configuration.
 
 # Examples
 
