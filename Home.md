@@ -6,7 +6,7 @@ Welcome to the Phoenix wiki.
 
 Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscore.html), you can use its features in your configs.
 
-# Example Configs
+# Examples
 
 - @TeeTrinker’s vim like modal config
   - https://gist.github.com/teetrinkers/9435065
