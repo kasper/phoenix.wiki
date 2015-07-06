@@ -1,12 +1,6 @@
 Phoenix
 =======
 
-## [[JavaScript-API]]
-
-## Additional JS Libraries
-
-Phoenix currently includes [Underscore.js](http://underscorejs.org), you can use its features in your configuration.
-
 ## Examples
 
 Feel free to add your own configuration to show other people the nice things you can do.
