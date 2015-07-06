@@ -1,25 +1,20 @@
-Phoenix
-=======
+Wiki for Phoenix
+================
+
+## JavaScript API
+
+See the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md).
 
 ## Examples
 
 Feel free to add your own configuration to show other people the nice things you can do.
 
-- @TeeTrinker’s vim like modal config
-  - https://gist.github.com/teetrinkers/9435065
-- @JasonM23’s config in literate coffee-script
-  - https://github.com/jasonm23/Phoenix-config/blob/master/Phoenix-config.litcoffee
-- @Jakemcc’s config
-  - https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js
-- @sennah911’s config
-  - https://gist.github.com/sennah911/10012494
-- An anonymous config found on gist.
-  - https://gist.github.com/anonymous/6dd96345f4a805dc7497
-- @alswl’s config
-  - https://github.com/alswl/.oOo./blob/master/.phoenix.js
-- @kasper’s config
-  - https://gist.github.com/kasper/b7c2a1596a90246c9ccd
-- @nb's config - maximize, move between screens, left/right half
-  - https://github.com/nb/dotfiles/blob/master/phoenix.js
-- @nylen's config - move windows around in grid layouts
-  - https://github.com/nylen/phoenix-config
+- @teetrinker’s Vim-like modal [configuration](https://gist.github.com/teetrinkers/9435065)
+- @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/Phoenix-config.litcoffee) — in literate CoffeeScript
+- @jakemcc’s [configuration](https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js)
+- @sennah911’s [configuration](https://gist.github.com/sennah911/10012494)
+- anonymous Gist-[configuration](https://gist.github.com/anonymous/6dd96345f4a805dc7497)
+- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
+- @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
+- @nb’s [configuration](https://github.com/nb/dotfiles/blob/master/phoenix.js) — maximise, move between screens and left/right half
+- @nylen’s [configuration](https://github.com/nylen/phoenix-config/) — move windows around in grid layouts
