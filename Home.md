@@ -18,3 +18,4 @@ Feel free to add your own configuration to show other people the nice things you
 - @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
 - @nb’s [configuration](https://github.com/nb/dotfiles/blob/master/phoenix.js) — maximise, move between screens and left/right half
 - @nylen’s [configuration](https://github.com/nylen/phoenix-config/) — move windows around in grid layouts
+- @NsLib's [configuration](https://github.com/NsLib/phoenix-conf) - vim-like modal(also global shortcuts) & custom layouts & quick switch windows
