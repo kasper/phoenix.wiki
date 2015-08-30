@@ -9,13 +9,18 @@ See the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md
 
 Feel free to add your own configuration to show other people the nice things you can do.
 
+### Current Version (1.5)
+
 - @teetrinker’s Vim-like modal [configuration](https://gist.github.com/teetrinkers/9435065)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/Phoenix-config.litcoffee) — in literate CoffeeScript
 - @jakemcc’s [configuration](https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js)
 - @sennah911’s [configuration](https://gist.github.com/sennah911/10012494)
 - Anonymous [configuration](https://gist.github.com/anonymous/6dd96345f4a805dc7497) from Gist
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
-- @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
 - @nb’s [configuration](https://github.com/nb/dotfiles/blob/master/phoenix.js) — maximise, move between screens and left/right half
 - @nylen’s [configuration](https://github.com/nylen/phoenix-config/) — move windows around in grid layouts
 - @NsLib’s [configuration](https://github.com/NsLib/phoenix-conf/) — Vim-like modal (also global shortcuts), custom layouts and quick switch windows
+
+### Pre-release (2.0)
+
+- @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
