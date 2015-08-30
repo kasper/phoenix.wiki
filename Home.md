@@ -9,7 +9,7 @@ See the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md
 
 Feel free to add your own configuration to show other people the nice things you can do.
 
-### Current Version (1.5)
+### Stable (1.5)
 
 - @teetrinker’s Vim-like modal [configuration](https://gist.github.com/teetrinkers/9435065)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/Phoenix-config.litcoffee) — in literate CoffeeScript
