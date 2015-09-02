@@ -24,4 +24,4 @@ Feel free to add your own configuration to show other people the nice things you
 ### Pre-release (2.0)
 
 - @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
-- @alswl's [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
+- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
