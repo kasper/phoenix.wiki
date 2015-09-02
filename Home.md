@@ -16,7 +16,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @jakemcc’s [configuration](https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js)
 - @sennah911’s [configuration](https://gist.github.com/sennah911/10012494)
 - Anonymous [configuration](https://gist.github.com/anonymous/6dd96345f4a805dc7497) from Gist
-- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
+- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/0da3c4f1a34fed3e787be617d586d8ec1ee3a0f8/.phoenix.js)
 - @nb’s [configuration](https://github.com/nb/dotfiles/blob/master/phoenix.js) — maximise, move between screens and left/right half
 - @nylen’s [configuration](https://github.com/nylen/phoenix-config/) — move windows around in grid layouts
 - @NsLib’s [configuration](https://github.com/NsLib/phoenix-conf/) — Vim-like modal (also global shortcuts), custom layouts and quick switch windows
@@ -24,3 +24,4 @@ Feel free to add your own configuration to show other people the nice things you
 ### Pre-release (2.0)
 
 - @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
+- @alswl's [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
