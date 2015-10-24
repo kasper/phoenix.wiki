@@ -20,9 +20,9 @@ Feel free to add your own configuration to show other people the nice things you
 - @nb’s [configuration](https://github.com/nb/dotfiles/blob/master/phoenix.js) — maximise, move between screens and left/right half
 - @nylen’s [configuration](https://github.com/nylen/phoenix-config/) — move windows around in grid layouts
 - @NsLib’s [configuration](https://github.com/NsLib/phoenix-conf/) — Vim-like modal (also global shortcuts), custom layouts and quick switch windows
-- @shayne's [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
 
 ### Pre-release (2.0)
 
 - @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
+- @shayne's [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
