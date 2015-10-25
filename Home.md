@@ -25,4 +25,4 @@ Feel free to add your own configuration to show other people the nice things you
 
 - @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
-- @shayne's [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
+- @shayne’s [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
