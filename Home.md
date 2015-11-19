@@ -11,7 +11,6 @@ Feel free to add your own configuration to show other people the nice things you
 
 ### Stable (1.5)
 
-- @teetrinker’s Vim-like modal [configuration](https://gist.github.com/teetrinkers/9435065)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/Phoenix-config.litcoffee) — in literate CoffeeScript
 - @jakemcc’s [configuration](https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js)
 - @sennah911’s [configuration](https://gist.github.com/sennah911/10012494)
