@@ -11,7 +11,7 @@ Feel free to add your own configuration to show other people the nice things you
 
 ### Stable (1.5)
 
-- @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/Phoenix-config.litcoffee) — in literate CoffeeScript
+- ~@jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/Phoenix-config.litcoffee) — in literate CoffeeScript~
 - @jakemcc’s [configuration](https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js)
 - @sennah911’s [configuration](https://gist.github.com/sennah911/10012494)
 - Anonymous [configuration](https://gist.github.com/anonymous/6dd96345f4a805dc7497) from Gist
@@ -25,3 +25,4 @@ Feel free to add your own configuration to show other people the nice things you
 - @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
 - @shayne’s [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
+- @jasonm23's [Phoenix 2.0 config - literate coffeescript](https://github.com/jasonm23/Phoenix-config)
