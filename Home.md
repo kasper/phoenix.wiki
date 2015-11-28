@@ -25,3 +25,4 @@ Feel free to add your own configuration to show other people the nice things you
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
 - @shayne’s [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/) — literate CoffeeScript
+- @jakemcc's [configuration](https://github.com/jakemcc/cljs-phoenix) - in ClojureScript
