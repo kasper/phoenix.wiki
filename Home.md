@@ -16,6 +16,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @shayne’s [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/) — literate CoffeeScript
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
+- @watsoncj's [configuration](https://github.com/watsoncj/phoenix-config/) - Grid layout and focus keybindings
 
 ### Archive (1.5)
 
