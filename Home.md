@@ -17,6 +17,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/) — literate CoffeeScript
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @watsoncj’s [configuration](https://github.com/watsoncj/phoenix-config/) — grid layout and focus key bindings
+- @jiexi's [configuration](https://github.com/jiexi/.files/blob/master/.phoenix.js) - Windows-like window management
 
 ### Archive (1.5)
 
