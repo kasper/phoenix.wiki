@@ -18,7 +18,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @watsoncj’s [configuration](https://github.com/watsoncj/phoenix-config/) — grid layout and focus key bindings
 - @jiexi’s [configuration](https://github.com/jiexi/.files/blob/master/.phoenix.js) — Windows-like window management bindings
-- @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config) - Prefix keys inspired by Divvy
+- @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config) — Prefix keys inspired by Divvy
 
 ### Archive (1.5)
 
