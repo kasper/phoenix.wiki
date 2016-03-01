@@ -11,7 +11,7 @@ Feel free to add your own configuration to show other people the nice things you
 
 ### Stable (2.0)
 
-- @kasper’s [configuration](https://gist.github.com/kasper/b7c2a1596a90246c9ccd)
+- @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
 - @shayne’s [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/) — literate CoffeeScript
