@@ -22,7 +22,6 @@ Feel free to add your own configuration to show other people the nice things you
 
 ### Archive (1.5)
 
-- @jakemcc’s [configuration](https://github.com/jakemcc/dotfiles/blob/master/home/.phoenix.js)
 - @sennah911’s [configuration](https://gist.github.com/sennah911/10012494)
 - Anonymous [configuration](https://gist.github.com/anonymous/6dd96345f4a805dc7497) from Gist
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/0da3c4f1a34fed3e787be617d586d8ec1ee3a0f8/.phoenix.js)
