@@ -19,6 +19,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @watsoncj’s [configuration](https://github.com/watsoncj/phoenix-config/) — grid layout and focus key bindings
 - @jiexi’s [configuration](https://github.com/jiexi/.files/blob/master/.phoenix.js) — Windows-like window management bindings
 - @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config) — Prefix keys inspired by Divvy
+- @mafredri’s [configuration](https://github.com/mafredri/phoenix-config) - in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings)
 
 ### Archive (1.5)
 
