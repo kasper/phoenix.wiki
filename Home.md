@@ -9,7 +9,7 @@ See the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md
 
 Feel free to add your own configuration to show other people the nice things you can do. You can also use GitHub search to find more [examples](https://github.com/search?utf8=✓&q=%22Phoenix.bind%22+filename%3Aphoenix.js).
 
-### Stable (2.0)
+### Stable (2.0–)
 
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
