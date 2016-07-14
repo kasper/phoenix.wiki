@@ -42,7 +42,7 @@ Also, you can use the new [managed handlers](https://github.com/kasper/phoenix/b
 2. `Window.windows() -> Window.all()`
 3. `Window.visibleWindows() -> Window.all({ visible: true })`
 4. `Window.visibleWindowsInOrder() -> Window.recent()`
-5. `#otherWindowsOnSameScreen() -> #others({ screen: window.screen })`
+5. `#otherWindowsOnSameScreen() -> #others({ screen: window.screen() })`
 6. `#otherWindowsOnAllScreens() -> #others()`
 7. `#windowsToWest() -> #neighbors('west')`
 8. `#windowsToEast() -> #neighbors('east')`
