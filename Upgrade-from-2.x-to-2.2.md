@@ -44,14 +44,14 @@ Also, you can use the new [managed handlers](https://github.com/kasper/phoenix/b
 4. `Window.visibleWindowsInOrder() -> Window.recent()`
 5. `#otherWindowsOnSameScreen() -> #others({ screen: window.screen() })`
 6. `#otherWindowsOnAllScreens() -> #others()`
-7. `#windowsToWest() -> #neighbors('west')`
-8. `#windowsToEast() -> #neighbors('east')`
-9. `#windowsToNorth() -> #neighbors('north')`
-10. `#windowsToSouth() -> #neighbors('south')`
-11. `#focusClosestWindowInWest() -> #focusClosestNeighbor('west')`
-12. `#focusClosestWindowInEast() -> #focusClosestNeighbor('east')`
-13. `#focusClosestWindowInNorth() -> #focusClosestNeighbor('north')`
-14. `#focusClosestWindowInSouth() -> #focusClosestNeighbor('south)`
+7. `#windowsToWest() -> #neighbours('west') or #neighbors('west')`
+8. `#windowsToEast() -> #neighbours('east') or #neighbors('east')`
+9. `#windowsToNorth() -> #neighbours('north') or #neighbors('north')`
+10. `#windowsToSouth() -> #neighbours('south') or #neighbors('south')`
+11. `#focusClosestWindowInWest() -> #focusClosestNeighbour('west') or #focusClosestNeighbor('west')`
+12. `#focusClosestWindowInEast() -> #focusClosestNeighbour('east') or #focusClosestNeighbor('east')`
+13. `#focusClosestWindowInNorth() -> #focusClosestNeighbour('north') or #focusClosestNeighbor('north')`
+14. `#focusClosestWindowInSouth() -> #focusClosestNeighbour('south') or #focusClosestNeighbor('south')`
 
 ## Command
 
