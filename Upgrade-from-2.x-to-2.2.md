@@ -11,7 +11,7 @@ Follow this guide to upgrade your configuration from 2.x to the new API in 2.2. 
 3. `Phoenix.after(double interval, Function callback) -> new Timer(double interval, boolean repeats, Function callback)`
 4. `Phoenix.every(double interval, Function callback) -> new Timer(double interval, boolean repeats, Function callback)`
 
-Also, you can use the new [managed handlers](https://github.com/kasper/phoenix/blob/2.2.1/API.md#managing-handlers) to let Phoenix manage the references to the handlers for you (i.e. you will not need to explicitly keep references to handlers).
+Also, you can use the new [managed handlers](https://github.com/kasper/phoenix/blob/2.2.1/API.md#managing-handlers) to let Phoenix manage the references to the handlers for you (i.e. you will not need to explicitly keep references to your handlers).
 
 ## Screen
 
