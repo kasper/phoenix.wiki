@@ -1,6 +1,3 @@
-Upgrade from 2.x to 2.2
-=======================
-
 Follow this guide to upgrade your configuration from 2.x to the new API in 2.2. Sorry for the trouble!
 
 ## Events
