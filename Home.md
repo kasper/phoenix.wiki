@@ -18,7 +18,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
 - @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
-- @jasonm23's [configuration for 2.2x](https://github.com/jasonm23/Phoenix-config/blob/2.2.x/phoenix.js.litcoffee)
+- @jasonm23's [configuration for 2.2x](https://github.com/jasonm23/Phoenix-config/blob/2.2.x/phoenix.js.litcoffee) - literate coffeescript.
 
 ### Archive (2.0–)
 
