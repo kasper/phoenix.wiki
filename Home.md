@@ -18,11 +18,12 @@ Feel free to add your own configuration to show other people the nice things you
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
 - @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
+- @jasonm23's [configuration for 2.2x](https://github.com/jasonm23/Phoenix-config/blob/2.2.x/phoenix.js.litcoffee)
 
 ### Archive (2.0–)
 
 - @shayne’s [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
-- @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/) — literate CoffeeScript
+- @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/2.0.x/phoenix.js.litcoffee) — literate CoffeeScript
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @watsoncj’s [configuration](https://github.com/watsoncj/phoenix-config/) — grid layout and focus key bindings
 - @jiexi’s [configuration](https://github.com/jiexi/.files/blob/master/.phoenix.js) — Windows-like window management bindings
