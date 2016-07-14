@@ -5,6 +5,10 @@ Wiki for Phoenix
 
 See the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md).
 
+## Upgrading
+
+- [[Upgrade from 2.x to 2.2|Upgrade from 2.x to 2.2]]
+
 ## Examples
 
 Feel free to add your own configuration to show other people the nice things you can do. You can also use GitHub search to find more [examples](https://github.com/search?utf8=✓&q=%22Window.focused%22+OR+%22Window.focusedWindow%22+filename%3Aphoenix.js).
