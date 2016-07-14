@@ -9,17 +9,20 @@ See the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md
 
 Feel free to add your own configuration to show other people the nice things you can do. You can also use GitHub search to find more [examples](https://github.com/search?utf8=✓&q=%22Window.focused%22+OR+%22Window.focusedWindow%22+filename%3Aphoenix.js).
 
-### Stable (2.0–)
+### Stable (2.2–)
 
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js)
-- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js), required version 2.2.1+
+- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
+- @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
+
+### Archive (2.0–)
+
 - @shayne’s [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/) — literate CoffeeScript
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @watsoncj’s [configuration](https://github.com/watsoncj/phoenix-config/) — grid layout and focus key bindings
 - @jiexi’s [configuration](https://github.com/jiexi/.files/blob/master/.phoenix.js) — Windows-like window management bindings
 - @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config/) — Prefix keys inspired by Divvy
-- @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
 
 ### Archive (1.5)
 
