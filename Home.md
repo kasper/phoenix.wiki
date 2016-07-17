@@ -11,7 +11,7 @@ See the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md
 
 ## Examples
 
-Feel free to add your own configuration to show other people the nice things you can do. You can also use GitHub search to find more [examples](https://github.com/search?utf8=✓&q=%22Window.focused%22+OR+%22Window.focusedWindow%22+filename%3Aphoenix.js).
+Feel free to add your own configuration to show other people the nice things you can do. You can also use GitHub search to find more [examples](https://github.com/search?utf8=✓&q=%22Window.focused%22+filename%3Aphoenix.js).
 
 ### Stable (2.2–)
 
