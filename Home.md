@@ -19,7 +19,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js)
 - @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/2.2.x/phoenix.js.litcoffee) — literate CoffeeScript
-- @garrow's reimplementation of a subset of SizeUp [phizeup.js](https://github.com/garrow/phoenix-configurations/blob/master/phizeup/phizeup.js) - very vanilla JS. 
+- @garrow’s reimplementation of a subset of SizeUp with [phizeup.js](https://github.com/garrow/phoenix-configurations/blob/master/phizeup/phizeup.js) — very vanilla JS
 
 ### Archive (2.0–)
 
