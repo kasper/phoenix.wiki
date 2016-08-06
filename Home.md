@@ -26,7 +26,7 @@ For more, see the [API documentation](https://github.com/kasper/phoenix/blob/mas
 
 ## Upgrading
 
-- [[Upgrade from 2.x to 2.2|Upgrade from 2.x to 2.2]]
+- [[Upgrade from 2.x to 2.2]]
 
 ## Examples
 
