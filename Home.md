@@ -3,7 +3,7 @@ Wiki for Phoenix
 
 ## Getting Started
 
-Below you will find a rudimentary configuration example. Copy and paste it to `~/.phoenix.js`. When you press the key combination <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd> on your keyboard the focused window will be moved to the centre of your main screen.
+Below you will find a rudimentary configuration example. Copy and paste it to `~/.phoenix.js`. When you press the key combination <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd> on your keyboard, the focused window will be moved to the centre of your main screen.
 
 ```javascript
 Key.on('z', [ 'ctrl', 'shift' ], function () {
