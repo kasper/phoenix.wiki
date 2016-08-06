@@ -22,7 +22,7 @@ Key.on('z', [ 'ctrl', 'shift' ], function () {
 });
 ```
 
-For more, see the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md).
+For more, see the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md) or check out some [[screenshots|Screenshots]].
 
 ## Upgrading
 
