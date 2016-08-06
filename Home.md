@@ -1,9 +1,28 @@
 Wiki for Phoenix
 ================
 
-## JavaScript API
+## Getting Started
 
-See the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md).
+Below you will find a rudimentary configuration example. Copy and paste it to `~/.phoenix.js`. When you press the key combination <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd> on your keyboard the focused window will be moved to the centre of your main screen.
+
+```javascript
+Key.on('z', [ 'ctrl', 'shift' ], function () {
+
+  var screenFrame = Screen.main().flippedVisibleFrame();
+  var window = Window.focused();
+
+  if (!window) {
+    return;
+  }
+
+  window.setTopLeft({
+    x: screenFrame.x + (screenFrame.width / 2) - (window.frame().width / 2),
+    y: screenFrame.y + (screenFrame.height / 2) - (window.frame().height / 2)
+  });
+});
+```
+
+For more, see the [API documentation](https://github.com/kasper/phoenix/blob/master/API.md).
 
 ## Upgrading
 
