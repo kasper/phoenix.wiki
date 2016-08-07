@@ -8,17 +8,15 @@ Below you will find a rudimentary configuration example. Copy and paste it to `~
 ```javascript
 Key.on('z', [ 'ctrl', 'shift' ], function () {
 
-  var screenFrame = Screen.main().flippedVisibleFrame();
+  var screen = Screen.main().flippedVisibleFrame();
   var window = Window.focused();
 
-  if (!window) {
-    return;
+  if (window) {
+    window.setTopLeft({
+      x: screen.x + (screen.width / 2) - (window.frame().width / 2),
+      y: screen.y + (screen.height / 2) - (window.frame().height / 2)
+    });
   }
-
-  window.setTopLeft({
-    x: screenFrame.x + (screenFrame.width / 2) - (window.frame().width / 2),
-    y: screenFrame.y + (screenFrame.height / 2) - (window.frame().height / 2)
-  });
 });
 ```
 
