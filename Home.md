@@ -37,6 +37,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/phoenix.js.litcoffee) — literate CoffeeScript
 - @garrow’s reimplementation of a subset of SizeUp with [phizeup.js](https://github.com/garrow/phoenix-configurations/blob/master/phizeup/phizeup.js) — very vanilla JS
+- @purag's [configuration](https://github.com/purag/.files/blob/master/.phoenix.js) with window hints (easy focus switching)
 
 ### Archive (2.0–)
 
