@@ -39,12 +39,12 @@ Feel free to add your own configuration to show other people the nice things you
 - @garrow’s reimplementation of a subset of SizeUp with [phizeup.js](https://github.com/garrow/phoenix-configurations/blob/master/phizeup/phizeup.js) — very vanilla JS
 - @purag’s [configuration](https://github.com/purag/.files/blob/master/.phoenix.js) — with window hints (easy focus switching)
 - @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config/) — Prefix keys inspired by Divvy
+- @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 
 ### Archive (2.0–)
 
 - @shayne’s [configuration](https://github.com/shayne/phonad/) — Xmonad/Amethyst inspired implementation (FlowType, Babel)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/2.0.x/phoenix.js.litcoffee) — literate CoffeeScript
-- @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @watsoncj’s [configuration](https://github.com/watsoncj/phoenix-config/) — grid layout and focus key bindings
 - @jiexi’s [configuration](https://github.com/jiexi/.files/blob/master/.phoenix.js) — Windows-like window management bindings
 
