@@ -13,3 +13,7 @@ A “light” modal displaying an app icon.
 A “dark” modal displaying an app icon with associated text.
 
 ![Dark modal displaying an app icon with associated text](https://raw.githubusercontent.com/kasper/phoenix/master/assets/modal-2.png)
+
+Advanced usage of modals to implement [window hints](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js#L459).
+
+![Modal window hints](https://ptpb.pw/39Ox.gif)
