@@ -33,7 +33,7 @@ Feel free to add your own configuration to show other people the nice things you
 ### Stable (2.2–)
 
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js) — chaining window management in CoffeeScript inspired by @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js)
-- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js) - work without Alt-Tab, Introduction(Chinese): [Windows management for hacker](https://blog.log4d.com/2016/04/windows-management-for-hacker/)
+- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/master/.phoenix.js) — work without Alt-Tab, introduction in Chinese: [Windows Management for Hacker](https://blog.log4d.com/2016/04/windows-management-for-hacker/)
 - @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/phoenix.js.litcoffee) — literate CoffeeScript
 - @garrow’s reimplementation of a subset of SizeUp with [phizeup.js](https://github.com/garrow/phoenix-configurations/blob/master/phizeup/phizeup.js) — very vanilla JS
