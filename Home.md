@@ -37,7 +37,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/phoenix.js.litcoffee) — literate CoffeeScript
 - @garrow’s reimplementation of a subset of SizeUp with [phizeup.js](https://github.com/garrow/phoenix-configurations/blob/master/phizeup/phizeup.js) — very vanilla JS
-- @purag’s [configuration](https://github.com/purag/.files/blob/master/.phoenix.js) — with window hints (easy focus switching)
+- @purag’s [configuration](https://github.com/purag/.files/blob/master/meat/osx/.phoenix.js) — with window hints (easy focus switching)
 - @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config/) — Prefix keys inspired by Divvy
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js) — in CoffeeScript with window chaining, modal (as in modes) keybindings, hinting windows and screens, and readline-like modals to evaluate JavaScript and execute shell commands
