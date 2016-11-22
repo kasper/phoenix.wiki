@@ -41,6 +41,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config/) — Prefix keys inspired by Divvy
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js) — in CoffeeScript with window chaining, modal (as in modes) keybindings, hinting windows and screens, and readline-like modals to evaluate JavaScript and execute shell commands
+- @kemar’s [configuration](https://github.com/kemar/phoenix-mercury-mover/) — Prefix keys inspired by MercuryMover
 
 ### Archive (2.0–)
 
