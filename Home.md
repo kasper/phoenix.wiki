@@ -42,7 +42,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js) — in CoffeeScript with window chaining, modal (as in modes) keybindings, hinting windows and screens, and readline-like modals to evaluate JavaScript and execute shell commands
 - @kemar’s [configuration](https://github.com/kemar/phoenix-mercury-mover/) — Prefix keys inspired by MercuryMover
-- @sudowork's [configuration](https://github.com/sudowork/phoenix-mercury-mover/) — Fork of @kemar's configuration. Prefix keys inspired by MercuryMover
+- @sudowork’s [configuration](https://github.com/sudowork/phoenix-mercury-mover/) — Fork of @kemar’s configuration, prefix keys inspired by MercuryMover
 
 ### Archive (2.0–)
 
