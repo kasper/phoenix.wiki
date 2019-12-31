@@ -33,7 +33,7 @@ Feel free to add your own configuration to show other people the nice things you
 ### Stable (2.2–)
 
 - @fabiospampinato’s [configuration](https://github.com/fabiospampinato/phoenix/) — powerful, easy to customize, tuned for web development, adds a space switcher
-- @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js) — chaining window management in CoffeeScript inspired by @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js)
+- @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js) — chaining window management inspired by @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/4d341048112d8a78f0115675875b929e88d06e28/mac/.phoenix.js) — work without Alt-Tab, introduction in Chinese: [Windows Management for Hacker](https://blog.log4d.com/2016/04/windows-management-for-hacker/)
 - @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/phoenix.js.litcoffee) — literate CoffeeScript
