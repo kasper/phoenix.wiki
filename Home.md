@@ -45,6 +45,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @kemar’s [configuration](https://github.com/kemar/phoenix-mercury-mover/) — Prefix keys inspired by MercuryMover
 - @sudowork’s [configuration](https://github.com/sudowork/phoenix-mercury-mover/) — Fork of @kemar’s configuration, prefix keys inspired by MercuryMover
 - @Jaredk3nt’s [configuration](https://github.com/Jaredk3nt/phoenix-padding/) — simple configuration with padded window sizes
+- @Mooninaut’s [configuration](https://github.com/Mooninaut/phoenix-move-windows) — Moves all windows to configured screens and spaces with a single key binding. In TypeScript using [phoenix-typings](https://github.com/mafredri/phoenix-typings/).
 
 ### Archive (2.0–)
 
