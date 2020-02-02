@@ -32,7 +32,7 @@ Feel free to add your own configuration to show other people the nice things you
 
 ### Stable (2.2–)
 
-- @azamuddin's [configuration](https://github.com/azamuddin/phoenix) - based on @kasper's configuration with modification to resemble those of Vim's navigation style. Read more on the link.
+- @azamuddin’s [configuration](https://github.com/azamuddin/phoenix/) - based on @kasper’s configuration with modification to resemble those of Vim’s navigation style
 - @fabiospampinato’s [configuration](https://github.com/fabiospampinato/phoenix/) — powerful, easy to customize, tuned for web development, adds a space switcher
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js) — chaining window management inspired by @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js)
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/4d341048112d8a78f0115675875b929e88d06e28/mac/.phoenix.js) — work without Alt-Tab, introduction in Chinese: [Windows Management for Hacker](https://blog.log4d.com/2016/04/windows-management-for-hacker/)
@@ -40,13 +40,13 @@ Feel free to add your own configuration to show other people the nice things you
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/phoenix.js.litcoffee) — literate CoffeeScript
 - @garrow’s reimplementation of a subset of SizeUp with [phizeup.js](https://github.com/garrow/phoenix-configurations/blob/master/phizeup/phizeup.js) — very vanilla JS
 - @purag’s [configuration](https://github.com/purag/.files/blob/master/meat/osx/.phoenix.js) — with window hints (easy focus switching)
-- @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config/) — Prefix keys inspired by Divvy, and window selection with filtering
+- @kgrossjo’s [configuration](https://github.com/kgrossjo/phoenix-config/) — prefix keys inspired by Divvy, and window selection with filtering
 - @jakemcc’s [configuration](https://github.com/jakemcc/cljs-phoenix/) — in ClojureScript
 - @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js) — in CoffeeScript with window chaining, modal (as in modes) keybindings, hinting windows and screens, and readline-like modals to evaluate JavaScript and execute shell commands
-- @kemar’s [configuration](https://github.com/kemar/phoenix-mercury-mover/) — Prefix keys inspired by MercuryMover
-- @sudowork’s [configuration](https://github.com/sudowork/phoenix-mercury-mover/) — Fork of @kemar’s configuration, prefix keys inspired by MercuryMover
+- @kemar’s [configuration](https://github.com/kemar/phoenix-mercury-mover/) — prefix keys inspired by MercuryMover
+- @sudowork’s [configuration](https://github.com/sudowork/phoenix-mercury-mover/) — fork of @kemar’s configuration, prefix keys inspired by MercuryMover
 - @Jaredk3nt’s [configuration](https://github.com/Jaredk3nt/phoenix-padding/) — simple configuration with padded window sizes
-- @Mooninaut’s [configuration](https://github.com/Mooninaut/phoenix-move-windows) — Moves all windows to configured screens and spaces with a single key binding. In TypeScript using [phoenix-typings](https://github.com/mafredri/phoenix-typings/).
+- @Mooninaut’s [configuration](https://github.com/Mooninaut/phoenix-move-windows) — moves all windows to configured screens and spaces with a single key binding. In TypeScript using [phoenix-typings](https://github.com/mafredri/phoenix-typings/).
 
 ### Archive (2.0–)
 
