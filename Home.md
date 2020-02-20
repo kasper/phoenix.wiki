@@ -47,6 +47,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @sudowork’s [configuration](https://github.com/sudowork/phoenix-mercury-mover/) — fork of @kemar’s configuration, prefix keys inspired by MercuryMover
 - @Jaredk3nt’s [configuration](https://github.com/Jaredk3nt/phoenix-padding/) — simple configuration with padded window sizes
 - @Mooninaut’s [configuration](https://github.com/Mooninaut/phoenix-move-windows) — moves all windows to configured screens and spaces with a single key binding. In TypeScript using [phoenix-typings](https://github.com/mafredri/phoenix-typings/).
+- @Danshan's [configuration](https://gist.github.com/danshan/a2039396cfa19ec2379a19feacf05dc0) — move windows to different screens and work without Alt-Tab
 
 ### Archive (2.0–)
 
