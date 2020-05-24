@@ -1,4 +1,4 @@
-You can use Safari’s Web Inspector to debug Phoenix. This only works on non-notarised versions of Phoenix (2.6.2 or later) or with debug builds. This can also be useful when you are developing your configuration since you can use the console as a shell (REPL). Follow the steps below to get started.
+You can use Safari’s Web Inspector to debug Phoenix. *Note, this only works on non-notarised versions of Phoenix (2.6.2 or later) or with debug builds.* This can also be useful when you are developing your configuration since you can use the console as a shell (REPL). Follow the steps below to get started.
 
 1. Make sure Phoenix is running.
 2. Open Safari.
