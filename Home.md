@@ -35,7 +35,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @azamuddin’s [configuration](https://github.com/azamuddin/phoenix/) — based on @kasper’s configuration with modification to resemble those of Vim’s navigation style
 - @fabiospampinato’s [configuration](https://github.com/fabiospampinato/phoenix/) — powerful, easy to customize, tuned for web development, adds a space switcher
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js) — chaining window management inspired by @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js)
-- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/4d341048112d8a78f0115675875b929e88d06e28/mac/.phoenix.js) — work without Alt-Tab, introduction in Chinese: [Windows Management for Hacker](https://blog.log4d.com/2016/04/windows-management-for-hacker/)
+- @alswl’s [configuration](https://github.com/alswl/.oOo./tree/master/mac/phoenix) — TypeScript, work without Alt-Tab, introduction in Chinese: [Windows Management for Hacker](https://blog.log4d.com/2016/04/windows-management-for-hacker/)
 - @mafredri’s [configuration](https://github.com/mafredri/phoenix-config/) — in TypeScript using typed [phoenix-typings](https://github.com/mafredri/phoenix-typings/)
 - @jasonm23’s [configuration](https://github.com/jasonm23/Phoenix-config/blob/master/phoenix.js.litcoffee) — literate CoffeeScript
 - @garrow’s reimplementation of a subset of SizeUp with [phizeup.js](https://github.com/garrow/phoenix-configurations/blob/master/phizeup/phizeup.js) — very vanilla JS
@@ -60,7 +60,7 @@ Feel free to add your own configuration to show other people the nice things you
 
 - @sennah911’s [configuration](https://gist.github.com/sennah911/10012494)
 - Anonymous [configuration](https://gist.github.com/anonymous/6dd96345f4a805dc7497) from Gist
-- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/0da3c4f1a34fed3e787be617d586d8ec1ee3a0f8/.phoenix.js)
+- @alswl’s [configuration](https://github.com/alswl/.oOo./blob/0da3c4f1a34fed3e787be617d586d8ec1ee3a0f8/.phoenix.js) work without Alt-Tab, introduction in Chinese: [Windows Management for Hacker](https://blog.log4d.com/2016/04/windows-management-for-hacker/)
 - @nb’s [configuration](https://github.com/nb/dotfiles/blob/master/phoenix.js) — maximise, move between screens and left/right half
 - @nylen’s [configuration](https://github.com/nylen/phoenix-config/) — move windows around in grid layouts
 - @NsLib’s [configuration](https://github.com/NsLib/phoenix-conf/) — Vim-like modal (also global shortcuts), custom layouts and quick switch windows
