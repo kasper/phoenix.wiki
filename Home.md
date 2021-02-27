@@ -48,6 +48,7 @@ Feel free to add your own configuration to show other people the nice things you
 - @Jaredk3nt’s [configuration](https://github.com/Jaredk3nt/phoenix-padding/) — simple configuration with padded window sizes
 - @Mooninaut’s [configuration](https://github.com/Mooninaut/phoenix-move-windows) — moves all windows to configured screens and spaces with a single key binding. In TypeScript using [phoenix-typings](https://github.com/mafredri/phoenix-typings/).
 - @Danshan’s [configuration](https://gist.github.com/danshan/a2039396cfa19ec2379a19feacf05dc0) — move windows to different screens and work without Alt-Tab
+- @nb’s [configuration](https://github.com/nb/dotfiles/blob/master/phoenix.js) — maximize, move between screens and left/right half, application-specific shortcuts
 
 ### Archive (2.0–)
 
@@ -61,6 +62,5 @@ Feel free to add your own configuration to show other people the nice things you
 - @sennah911’s [configuration](https://gist.github.com/sennah911/10012494)
 - Anonymous [configuration](https://gist.github.com/anonymous/6dd96345f4a805dc7497) from Gist
 - @alswl’s [configuration](https://github.com/alswl/.oOo./blob/0da3c4f1a34fed3e787be617d586d8ec1ee3a0f8/.phoenix.js) work without Alt-Tab, introduction in Chinese: [Windows Management for Hacker](https://blog.log4d.com/2016/04/windows-management-for-hacker/)
-- @nb’s [configuration](https://github.com/nb/dotfiles/blob/master/phoenix.js) — maximise, move between screens and left/right half
 - @nylen’s [configuration](https://github.com/nylen/phoenix-config/) — move windows around in grid layouts
 - @NsLib’s [configuration](https://github.com/NsLib/phoenix-conf/) — Vim-like modal (also global shortcuts), custom layouts and quick switch windows
