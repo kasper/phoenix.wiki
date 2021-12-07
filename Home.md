@@ -32,6 +32,7 @@ Feel free to add your own configuration to show other people the nice things you
 
 ### Stable (2.2–)
 
+- @nik3daz's [configuration](https://github.com/nik3daz/spin2win) — Xmonad-like experience designed to optimize "Pick a monitor, pick an app, show it there"
 - @azamuddin’s [configuration](https://github.com/azamuddin/phoenix/) — based on @kasper’s configuration with modification to resemble those of Vim’s navigation style
 - @fabiospampinato’s [configuration](https://github.com/fabiospampinato/phoenix/) — powerful, easy to customize, tuned for web development, adds a space switcher
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js) — chaining window management inspired by @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js)
