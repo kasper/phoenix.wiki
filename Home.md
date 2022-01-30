@@ -3,24 +3,7 @@ Wiki for Phoenix
 
 ## Getting Started
 
-Below you will find a basic configuration example. Copy and paste it to `~/.phoenix.js`. When you press the key combination <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd> on your keyboard, the focused window will be moved to the centre of your main screen.
-
-```javascript
-Key.on('z', [ 'ctrl', 'shift' ], function () {
-
-  var screen = Screen.main().flippedVisibleFrame();
-  var window = Window.focused();
-
-  if (window) {
-    window.setTopLeft({
-      x: screen.x + (screen.width / 2) - (window.frame().width / 2),
-      y: screen.y + (screen.height / 2) - (window.frame().height / 2)
-    });
-  }
-});
-```
-
-For more, see the [API documentation](https://github.com/kasper/phoenix/blob/master/docs/API.md) or some [[screenshots|Screenshots]].
+For getting started, read the [documentation](https://kasper.github.io/phoenix/). Happy hacking! 👩🏼‍💻
 
 ## Upgrading
 
@@ -32,7 +15,7 @@ Feel free to add your own configuration to show other people the nice things you
 
 ### Stable (2.2–)
 
-- @nik3daz's [configuration](https://github.com/nik3daz/spin2win) — Xmonad-like experience designed to optimize "Pick a monitor, pick an app, show it there"
+- @nik3daz’s [configuration](https://github.com/nik3daz/spin2win/) — Xmonad-like experience designed to optimize “pick a monitor, pick an app, show it there”
 - @azamuddin’s [configuration](https://github.com/azamuddin/phoenix/) — based on @kasper’s configuration with modification to resemble those of Vim’s navigation style
 - @fabiospampinato’s [configuration](https://github.com/fabiospampinato/phoenix/) — powerful, easy to customize, tuned for web development, adds a space switcher
 - @kasper’s [configuration](https://github.com/kasper/.config/blob/master/phoenix/phoenix.js) — chaining window management inspired by @metakirby5’s [configuration](https://github.com/metakirby5/.dots/blob/master/osx/.phoenix.js)
